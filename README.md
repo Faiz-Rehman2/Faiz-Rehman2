@@ -1,25 +1,153 @@
-<h1 align="center">Hi 👋, I'm Faiz Ur Rehman</h1>
-<h3 align="center">A passionate MERN Stack developer from Karachi, Pakistan.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=faiz-rehman2&label=Profile%20views&color=0e75b6&style=flat" alt="faiz-rehman2" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=faiz-rehman2" alt="faiz-rehman2" /></a> </p>
+\<div align="center">
 
-- 👨‍💻 All of my projects are available at [https://github.com/Faiz-Rehman2](https://github.com/Faiz-Rehman2)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=27\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Hi%2C+I)'m+Faiz+Ur+Rehman+%F0%9F%91%8B;MERN+Stack+Developer+%F0%9F%92%BB;Building+Web+Applications+%F0%9F%9A%80;Exploring+AI+Engineering+%F0%9F%A4%96;Turning+Ideas+Into+Code+%E2%9C%A8" alt="Typing SVG" />
 
-- 💬 Ask me about **javascript, react js, node js**
+# `> FAIZ UR REHMAN`
 
-- 📫 How to reach me **faizrehman9o11@gmail.com**
+### Creative Developer | MERN Stack Developer | AI Engineering Explorer
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/Location-Karachi%2C%20Pakistan-00F7FF?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Karachi%2C%20Pakistan-00F7FF?style=for-the-badge\&logo=googlemaps\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Focus-Full%20Stack%20Development-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Focus-Full%20Stack%20Development-8A2BE2?style=for-the-badge)" /> \</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+\
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=faiz-rehman2&show_icons=true&locale=en&layout=compact" alt="faiz-rehman2" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=faiz-rehman2&show_icons=true&locale=en" alt="faiz-rehman2" /></p>
+\</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=faiz-rehman2&" alt="faiz-rehman2" /></p>
+---
+
+## 👨‍💻 About Me
+
+```javascript
+const faiz = {
+    name: "Faiz Ur Rehman",
+    location: "Karachi, Pakistan",
+    education: "BS Computer Science Graduate",
+    role: "MERN Stack Developer",
+
+    interests: [
+        "Full Stack Development",
+        "AI Engineering",
+        "Generative AI",
+        "Software Architecture",
+        "Game Development"
+    ],
+
+    currentlyLearning: [
+        "Python",
+        "AI Engineering",
+        "RAG & AI Agents",
+        "Data Analytics"
+    ],
+
+    motto: "Code. Create. Innovate. Repeat."
+};
+
+console.log("Welcome to my GitHub!");
+```
+
+I'm a Computer Science graduate and developer passionate about building modern, scalable, and user-friendly applications.
+
+I enjoy exploring new technologies, solving real-world problems, and transforming ideas into practical software solutions.
+
+Currently expanding my knowledge in AI Engineering, Generative AI, and intelligent application development.
+
+---
+
+## ⚡ Tech Stack & Tools
+
+### Frontend
+
+
+
+
+\
+
+
+### Backend & Database
+
+
+
+\
+
+
+### Programming & AI
+
+\
+
+
+### Tools
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 🏫 Multi-Tenant School ERP
+
+A comprehensive school management platform designed to manage multiple schools with dedicated portals and centralized administration.
+
+**Tech:** React, Node.js, Express.js, PostgreSQL
+
+### 🌐 Full Stack Web Applications
+
+Building responsive dashboards, REST API integrations, authentication systems, and dynamic web applications.
+
+**Tech:** MongoDB, Express.js, React, Node.js
+
+### 🎮 2D Game Development
+
+Exploring game mechanics, character movement, enemy AI, and immersive gameplay experiences.
+
+**Tech:** Godot Engine, GDScript
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Faiz-Rehman2&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Faiz-Rehman2\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Faiz-Rehman2&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Faiz-Rehman2\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Faiz-Rehman2&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Faiz-Rehman2\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🌱 Currently Exploring
+
+- AI Engineering & LLM Applications
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Automation
+- Data Analytics
+- Scalable Backend Architecture
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and building meaningful projects.
+
+- GitHub: [@Faiz-Rehman2](https://github.com/Faiz-Rehman2)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/faiz-ur-rehman-662620331/)
+- Dev.to: [My Developer Blog](https://dev.to/faiz_urrehman_c8029f5450)
+
+---
+
+\<div align="center">
+
+### `while(alive) { keepCoding(); }` 💻
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F7FF,100:8A2BE2\&height=100\&section=footer)" />
+
+**Thanks for visiting my profile! ⭐**
+
+\</div>
