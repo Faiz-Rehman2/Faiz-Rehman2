@@ -1,197 +1,138 @@
+<div align="center">
+<img src="assets/profile-banner.png" width="100%" alt="Faiz Ur Rehman, MERN Stack Developer and AI Engineering Explorer. Code. Create. Innovate. Repeat.">
+<br>
+<img src="assets/typing.svg" width="100%" alt="Hi, I'm Faiz Ur Rehman. MERN Stack Developer and AI Engineering Explorer.">
+</div>
 
+<h2><img src="assets/headers/about.svg" width="100%" alt="About Me"></h2>
 
-\<div align="center">
+I’m a **BS Computer Science graduate** from **Karachi, Pakistan**. I build web applications as a **MERN Stack Developer**, and my second focus is **AI Engineering**.
 
-\<img src="assets/profile-banner.png" width="100%" alt="Faiz Ur Rehman - Neon Developer Banner" />
+- 💻 Responsive interfaces, dashboards and REST APIs
+- 🤖 Exploring Python, RAG, LLM applications and AI automation
+- 🎮 Game development with Godot
 
-\<br/>
+<h2><img src="assets/headers/terminal.svg" width="100%" alt="Developer Terminal"></h2>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=750&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=25\&duration=2500\&pause=800\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=Hey%2C+I)'m+Faiz+Ur+Rehman+%F0%9F%91%8B;MERN+Stack+Developer+%F0%9F%92%BB;AI+Engineering+Explorer+%F0%9F%A4%96;Building+Ideas+Into+Reality+%F0%9F%9A%80;Code.+Create.+Innovate.+Repeat." alt="Typing animation" />
-
-### `> FULL STACK DEVELOPER | AI ENGINEERING EXPLORER`
-
-
-\
-
-
-\<img src="[https://komarev.com/ghpvc/?username=Faiz-Rehman2&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Faiz-Rehman2\&style=for-the-badge\&color=8A2BE2\&label=PROFILE+VIEWS)" />
-
-\</div>
-
----
-
-## 🧑‍💻 WHO AM I?
-
-```javascript
+```js
+// faiz@karachi:~$ node developer.js
 const developer = {
-    name: "Faiz Ur Rehman",
-    username: "Faiz-Rehman2",
-    location: "Karachi, Pakistan",
-    education: "BS Computer Science Graduate",
-
-    role: [
-        "MERN Stack Developer",
-        "AI Engineering Explorer"
-    ],
-
-    interests: [
-        "Full Stack Development",
-        "Artificial Intelligence",
-        "Generative AI",
-        "Game Development",
-        "Software Engineering"
-    ],
-
-    currentlyLearning: [
-        "Python",
-        "AI Engineering",
-        "RAG & AI Agents",
-        "Data Analytics"
-    ],
-
-    philosophy: "Code. Create. Innovate. Repeat."
+  name: "Faiz Ur Rehman",
+  username: "Faiz-Rehman2",
+  location: "Karachi, Pakistan",
+  education: "BS Computer Science Graduate",
+  role: "MERN Stack Developer",
+  secondaryFocus: "AI Engineering",
+  interests: ["Full Stack Development", "Generative AI", "Game Development"],
+  motto: "Code. Create. Innovate. Repeat.",
 };
 
-console.log("Welcome to my digital workspace!");
+console.log(`Welcome to ${developer.name}'s workspace!`);
+// Welcome to Faiz Ur Rehman's workspace!
 ```
 
-I'm a Computer Science graduate passionate about creating modern, scalable, and user-friendly digital experiences.
+<h2><img src="assets/headers/stack.svg" width="100%" alt="Technology Stack"></h2>
 
-I enjoy building full-stack applications, exploring emerging technologies, and solving real-world problems through code.
+<h3 align="center">Frontend</h3>
 
-Currently exploring the world of AI Engineering, Generative AI, and intelligent software applications.
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-0E1328?style=for-the-badge&logo=html5&logoColor=00F7FF" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-0E1328?style=for-the-badge&logo=css&logoColor=00F7FF" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-0E1328?style=for-the-badge&logo=javascript&logoColor=00F7FF" alt="JavaScript">
+<img src="https://img.shields.io/badge/React-0E1328?style=for-the-badge&logo=react&logoColor=00F7FF" alt="React">
+<img src="https://img.shields.io/badge/Bootstrap-0E1328?style=for-the-badge&logo=bootstrap&logoColor=00F7FF" alt="Bootstrap">
+<img src="https://img.shields.io/badge/Next.js-0E1328?style=for-the-badge&logo=nextdotjs&logoColor=00F7FF" alt="Next.js">
+</p>
 
----
+<h3 align="center">Backend &amp; Databases</h3>
 
-## ⚡ TECH ARSENAL
+<p align="center">
+<img src="https://img.shields.io/badge/Node.js-0E1328?style=for-the-badge&logo=nodedotjs&logoColor=B57BFF" alt="Node.js">
+<img src="https://img.shields.io/badge/Express.js-0E1328?style=for-the-badge&logo=express&logoColor=B57BFF" alt="Express.js">
+<img src="https://img.shields.io/badge/MongoDB-0E1328?style=for-the-badge&logo=mongodb&logoColor=B57BFF" alt="MongoDB">
+<img src="https://img.shields.io/badge/PostgreSQL-0E1328?style=for-the-badge&logo=postgresql&logoColor=B57BFF" alt="PostgreSQL">
+</p>
 
-\<div align="center">
+<h3 align="center">Programming Languages</h3>
 
-### FRONTEND DEVELOPMENT
+<p align="center">
+<img src="https://img.shields.io/badge/JavaScript-0E1328?style=for-the-badge&logo=javascript&logoColor=FF00FF" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-0E1328?style=for-the-badge&logo=python&logoColor=FF00FF" alt="Python">
+<img src="https://img.shields.io/badge/C%2B%2B-0E1328?style=for-the-badge&logo=cplusplus&logoColor=FF00FF" alt="C++">
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nextjs&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nextjs\&theme=dark)" />
+<h3 align="center">Developer Tools</h3>
 
-### BACKEND & DATABASE
+<p align="center">
+<img src="https://img.shields.io/badge/Git-0E1328?style=for-the-badge&logo=git&logoColor=E6EAF5" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-0E1328?style=for-the-badge&logo=github&logoColor=E6EAF5" alt="GitHub">
+<img src="https://img.shields.io/badge/VS_Code-0E1328?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTZFQUY1IiBzdHJva2Utd2lkdGg9IjIuNiI%2BPHBhdGggZD0iTTggNmwtNiA2IDYgNk0xNiA2bDYgNi02IDYiLz48L3N2Zz4%3D" alt="VS Code">
+<img src="https://img.shields.io/badge/Postman-0E1328?style=for-the-badge&logo=postman&logoColor=E6EAF5" alt="Postman">
+<img src="https://img.shields.io/badge/Docker-0E1328?style=for-the-badge&logo=docker&logoColor=E6EAF5" alt="Docker">
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres\&theme=dark)" />
+<h2><img src="assets/headers/projects.svg" width="100%" alt="Featured Projects"></h2>
 
-### PROGRAMMING & AI
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🏫 Multi-Tenant School ERP</h3>
+<p>A multi-tenant school management system with centralized administration and dedicated portals.</p>
+<p><code>React</code> <code>Node.js</code> <code>Express.js</code> <code>PostgreSQL</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🥷 2D Ninja Platformer</h3>
+<p>A 2D action platformer with player movement, combat, enemy AI, checkpoints and gameplay mechanics.</p>
+<p><code>Godot Engine</code> <code>GDScript</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🌐 Full Stack Web Applications</h3>
+<p>Responsive dashboards, REST API integrations and modern web applications.</p>
+<ul><li><a href="https://github.com/Faiz-Rehman2/Music-Web-Player">Music Web Player</a>: React, Redux Toolkit</li><li><a href="https://github.com/Faiz-Rehman2/Full-Stack-App">Full-Stack-App</a>: Express and MongoDB API for products and orders</li><li><a href="https://github.com/Faiz-Rehman2/Blogging-apis">Blogging APIs</a>: Express, MongoDB</li></ul>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 AI Engineering Projects</h3>
+<p>Exploring Python, RAG, LLM applications and AI automation.</p>
+<p><code>Python</code> <code>RAG</code> <code>LLMs</code></p>
+</td>
+</tr>
+</table>
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp&theme=dark](https://skillicons.dev/icons?i=python,cpp\&theme=dark)" />
+<h2><img src="assets/headers/analytics.svg" width="100%" alt="GitHub Analytics"></h2>
 
-### TOOLS & ENVIRONMENT
+<p align="center">
+<img src="https://raw.githubusercontent.com/Faiz-Rehman2/Faiz-Rehman2/output/stats.svg" width="55%" alt="GitHub profile statistics for Faiz-Rehman2">
+<img src="https://raw.githubusercontent.com/Faiz-Rehman2/Faiz-Rehman2/output/top-langs.svg" width="36%" alt="Most used programming languages">
+</p>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Faiz-Rehman2&background=080B18&border=8A2BE2&ring=00F7FF&fire=FF00FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F7FF&sideLabels=E6EAF5&dates=AEB7CC&stroke=8A2BE2" width="70%" alt="GitHub contribution streak">
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,docker\&theme=dark)" />
+<h2><img src="assets/headers/snake.svg" width="100%" alt="Contribution Snake"></h2>
 
-\</div>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Faiz-Rehman2/Faiz-Rehman2/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/Faiz-Rehman2/Faiz-Rehman2/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation eating my GitHub contribution graph">
+</picture>
+</p>
 
----
+<h2><img src="assets/headers/learning.svg" width="100%" alt="Currently Learning"></h2>
 
-## 🚀 FEATURED PROJECTS
+- 🐍 **Python** for AI engineering
+- 🧠 **Retrieval-Augmented Generation (RAG)**
+- 💬 **LLM application** development
+- ⚙️ **AI agents** and automation
+- 📊 **Data analytics**
 
-\<table>
-\<tr>
-\<td width="50%">
+<h2><img src="assets/headers/connect.svg" width="100%" alt="Connect With Me"></h2>
 
-### 🏫 Multi-Tenant School ERP
+<p align="center">
+<a href="https://www.linkedin.com/in/faiz-ur-rehman-662620331/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGRkZGRiI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSI3IiByPSI1Ii8%2BPHBhdGggZD0iTTIgMjNjMC02IDQtOSAxMC05czEwIDMgMTAgOXoiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+<a href="https://dev.to/faiz_urrehman_c8029f5450"><img src="https://img.shields.io/badge/Dev.to-8A2BE2?style=for-the-badge&logo=devdotto&logoColor=FFFFFF" alt="Dev.to"></a>
+<a href="https://github.com/Faiz-Rehman2"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
+</p>
 
-A comprehensive school management system with centralized administration and dedicated portals.
-
-**Stack:** React, Node.js, Express, PostgreSQL
-
-\</td> \<td width="50%">
-
-### 🌐 Full Stack Web Applications
-
-Responsive dashboards, REST API integrations, dynamic interfaces, and modern web experiences.
-
-**Stack:** MERN Stack
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
-
-### 🎮 2D Ninja Platformer
-
-A game development project featuring character movement, enemy AI, combat, checkpoints, and gameplay mechanics.
-
-**Stack:** Godot, GDScript
-
-\</td> \<td width="50%">
-
-### 🤖 AI Engineering Experiments
-
-Exploring intelligent applications, RAG pipelines, LLMs, and AI-powered automation.
-
-**Stack:** Python, AI, RAG
-
-\</td> \</tr> \</table>
-
----
-
-## 📊 GITHUB ANALYTICS
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Faiz-Rehman2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=Faiz-Rehman2\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00F7FF\&icon_color=8A2BE2\&text_color=FFFFFF)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Faiz-Rehman2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Faiz-Rehman2\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00F7FF\&text_color=FFFFFF)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Faiz-Rehman2&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=00F7FF&currStreakLabel=00F7FF](https://streak-stats.demolab.com?user=Faiz-Rehman2\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=8A2BE2\&fire=00F7FF\&currStreakLabel=00F7FF)" />
-
-\</div>
-
----
-
-## 🐍 CONTRIBUTION ACTIVITY
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/Faiz-Rehman2/Faiz-Rehman2/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Faiz-Rehman2/Faiz-Rehman2/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake" />
-
-\</div>
-
----
-
-## 🌱 CURRENTLY EXPLORING
-
-- 🤖 AI Engineering & LLM Applications
-- 🧠 Retrieval-Augmented Generation (RAG)
-- ⚙️ AI Agents & Automation
-- 📊 Data Analytics
-- 🏗️ Scalable Backend Architecture
-- 💡 Building practical software products
-
----
-
-## 🤝 CONNECT WITH ME
-
-\<div align="center">
-
-\<a href="[https://github.com/Faiz-Rehman2](https://github.com/Faiz-Rehman2)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/faiz-ur-rehman-662620331/](https://www.linkedin.com/in/faiz-ur-rehman-662620331/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://dev.to/faiz_urrehman_c8029f5450](https://dev.to/faiz_urrehman_c8029f5450)"> \<img src="[https://img.shields.io/badge/Dev.to-000000?style=for-the-badge&logo=dev.to&logoColor=white](https://img.shields.io/badge/Dev.to-000000?style=for-the-badge\&logo=dev.to\&logoColor=white)"/> \</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-### 💻 DEVELOPER MODE: ALWAYS ON
-
-```bash
-> initializing creativity...
-> loading developer mindset...
-> building something amazing...
-> status: KEEP CODING 🚀
-```
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:8A2BE2,100:080B18&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00F7FF,50:8A2BE2,100:080B18\&height=120\&section=footer)" />
-
-**Thanks for visiting my digital workspace!**
-
-⭐ If you find something interesting, feel free to explore my repositories.
-
-\</div>
+<img src="assets/footer.svg" width="100%" alt="Code. Create. Innovate. Repeat. Thanks for visiting my digital workspace.">
